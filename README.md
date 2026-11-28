@@ -1,9 +1,9 @@
 # School Management System — Video Tutorials (Urdu & English)
 
-**82 free step-by-step video tutorials** of a complete cloud school management system (school ERP): fees and
+**84 free step-by-step video tutorials** of a complete cloud school management system (school ERP): fees and
 vouchers, online fee payment, attendance (QR, biometric, face), exams and result cards, salaries and payroll, WhatsApp and
 SMS alerts, transport, library, hostel, the parent, teacher and student portals and the mobile app — about
-3 hours 10 minutes in all, recorded on the real screens with **Urdu and English captions**.
+3 hours 14 minutes in all, recorded on the real screens with **Urdu and English captions**.
 
 - 🌐 **Website:** [ourschoolsoftware.com](https://ourschoolsoftware.com) · [educationist.pk](https://educationist.pk) (Pakistan) · [easyschoolin.com](https://easyschoolin.com)
 - ▶️ **YouTube:** [School Management System channel](https://www.youtube.com/@schoolmanagementsystem)
@@ -16,7 +16,7 @@ SMS alerts, transport, library, hostel, the parent, teacher and student portals 
 
 - [Explainers](#explainers) — 15 videos
 - [Setup guides](#setup-guides) — 18 videos
-- [Admin training](#admin-training) — 31 videos
+- [Admin training](#admin-training) — 33 videos
 - [Accountant training](#accountant-training) — 3 videos
 - [Teacher training](#teacher-training) — 5 videos
 - [For parents](#for-parents) — 5 videos
@@ -76,6 +76,7 @@ The full training for principals and office staff, module by module, on the real
 
 | # | Video | Length | Watch |
 |---|---|---|---|
+| A01 | **Getting around**<br>سافٹ ویئر میں راستہ | 2:06 | [▶ YouTube](https://youtu.be/THt2a5_XjjU) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/getting-around/) · [MP4](videos/03-admin-training/A01-getting-around.mp4) |
 | A02 | **First setup**<br>پہلا سیٹ اپ | 3:23 | [▶ YouTube](https://youtu.be/pUkb4iPXsno) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/first-setup/) · [MP4](videos/03-admin-training/A02-first-setup.mp4) |
 | A03 | **Admissions**<br>داخلے: انکوائری سے داخلے تک | 4:22 | [▶ YouTube](https://youtu.be/Jui_yJobiyo) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/admissions/) · [MP4](videos/03-admin-training/A03-admissions.mp4) |
 | A04 | **Students**<br>طلبہ کا ریکارڈ | 3:13 | [▶ YouTube](https://youtu.be/_FcZwbeLcwA) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/students/) · [MP4](videos/03-admin-training/A04-students.mp4) |
@@ -99,6 +100,7 @@ The full training for principals and office staff, module by module, on the real
 | A20 | **Study material & online classes**<br>اسٹڈی میٹیریل اور آن لائن کلاسز | 1:35 | [▶ YouTube](https://youtu.be/ly77HkU7gDY) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/study-material-and-online-classes/) · [MP4](videos/03-admin-training/A20-material-online.mp4) |
 | A21 | **Behaviour, health & PTM**<br>رویہ، صحت اور والدین سے ملاقات | 2:47 | [▶ YouTube](https://youtu.be/oSHoWORSLBc) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/behaviour-health-and-ptm/) · [MP4](videos/03-admin-training/A21-behaviour-health-ptm.mp4) |
 | A22 | **Messages & noticeboard**<br>پیغامات: ایس ایم ایس، واٹس ایپ، ایپ اور نوٹس بورڈ | 2:16 | [▶ YouTube](https://youtu.be/ADch_TAVhQ4) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/messages-and-noticeboard/) · [MP4](videos/03-admin-training/A22-messages.mp4) |
+| A23 | **Transport**<br>ٹرانسپورٹ | 2:12 | [▶ YouTube](https://youtu.be/l7UyYv0EKJ8) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/transport/) · [MP4](videos/03-admin-training/A23-transport.mp4) |
 | A24 | **Hostel**<br>ہاسٹل | 3:09 | [▶ YouTube](https://youtu.be/PKNJA8KJqlY) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/hostel/) · [MP4](videos/03-admin-training/A24-hostel.mp4) |
 | A25 | **Library**<br>لائبریری | 2:39 | [▶ YouTube](https://youtu.be/0sxCyBCCKvo) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/library/) · [MP4](videos/03-admin-training/A25-library.mp4) |
 | A26 | **Stock & school shop**<br>اسٹاک اور اسکول شاپ | 2:35 | [▶ YouTube](https://youtu.be/3ygA5FiBnY4) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/stock-and-school-shop/) · [MP4](videos/03-admin-training/A26-stock-shop.mp4) |
