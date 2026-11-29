@@ -1,9 +1,9 @@
 # School Management System — Video Tutorials (Urdu & English)
 
-**84 free step-by-step video tutorials** of a complete cloud school management system (school ERP): fees and
+**98 free step-by-step video tutorials** of a complete cloud school management system (school ERP): fees and
 vouchers, online fee payment, attendance (QR, biometric, face), exams and result cards, salaries and payroll, WhatsApp and
 SMS alerts, transport, library, hostel, the parent, teacher and student portals and the mobile app — about
-3 hours 14 minutes in all, recorded on the real screens with **Urdu and English captions**.
+3 hours 38 minutes in all, recorded on the real screens with **Urdu and English captions**.
 
 - 🌐 **Website:** [ourschoolsoftware.com](https://ourschoolsoftware.com) · [educationist.pk](https://educationist.pk) (Pakistan) · [easyschoolin.com](https://easyschoolin.com)
 - ▶️ **YouTube:** [School Management System channel](https://www.youtube.com/@schoolmanagementsystem)
@@ -16,11 +16,11 @@ SMS alerts, transport, library, hostel, the parent, teacher and student portals 
 
 - [Explainers](#explainers) — 15 videos
 - [Setup guides](#setup-guides) — 18 videos
-- [Admin training](#admin-training) — 33 videos
+- [Admin training](#admin-training) — 44 videos
 - [Accountant training](#accountant-training) — 3 videos
-- [Teacher training](#teacher-training) — 5 videos
-- [For parents](#for-parents) — 5 videos
-- [For students](#for-students) — 3 videos
+- [Teacher training](#teacher-training) — 6 videos
+- [For parents](#for-parents) — 6 videos
+- [For students](#for-students) — 4 videos
 - [Other staff](#other-staff) — 2 videos
 
 ## Explainers
@@ -109,6 +109,17 @@ The full training for principals and office staff, module by module, on the real
 | A29 | **Gate & visitors**<br>گیٹ اور وزیٹرز | 2:40 | [▶ YouTube](https://youtu.be/xcuXoUFqLsg) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/gate-and-visitors/) · [MP4](videos/03-admin-training/A29-gate.mp4) |
 | A30 | **Tasks, leave & complaints**<br>کام، چھٹیاں اور والدین کی شکایات | 2:06 | [▶ YouTube](https://youtu.be/AOLDJNrJflE) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/tasks-leave-and-complaints/) · [MP4](videos/03-admin-training/A30-tasks-leave-complaints.mp4) |
 | A31 | **Certificates**<br>سرٹیفکیٹس | 2:00 | [▶ YouTube](https://youtu.be/Bjiz0uqECpA) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/certificates/) · [MP4](videos/03-admin-training/A31-certificates.mp4) |
+| A32 | **Teaching log: what was really taught**<br>تدریسی ریکارڈ: اصل میں کیا پڑھایا | 2:13 | [▶ YouTube](https://youtu.be/PzxB857khBg) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/teaching-log-what-was-really-taught/) · [MP4](videos/03-admin-training/A32-teaching-log.mp4) |
+| A33 | **Curriculum, SLOs & versions**<br>نصاب، تعلیمی نتائج اور ورژن | 1:59 | [▶ YouTube](https://youtu.be/LHJsgRiPWZQ) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/curriculum-slos-and-versions/) · [MP4](videos/03-admin-training/A33-curriculum-slos.mp4) |
+| A34 | **Class checks: who has understood**<br>کلاس جانچ: کون سمجھا، کون نہیں | 1:51 | [▶ YouTube](https://youtu.be/OcJp03oQGTg) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/class-checks-who-has-understood/) · [MP4](videos/03-admin-training/A34-class-checks.mp4) |
+| A35 | **Skills & development**<br>مہارتیں اور بچے کی نشوونما | 1:53 | [▶ YouTube](https://youtu.be/wAJAErYtd68) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/skills-and-development/) · [MP4](videos/03-admin-training/A35-skills-development.mp4) |
+| A36 | **Question-wise marks & analysis**<br>سوال وار نمبر اور تجزیہ | 1:17 | [▶ YouTube](https://youtu.be/HcWjgDIHJ-I) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/question-wise-marks-and-analysis/) · [MP4](videos/03-admin-training/A36-question-marks.mp4) |
+| A37 | **Support plans & learning profile**<br>مدد کے منصوبے اور بچے کا تعلیمی خاکہ | 2:02 | [▶ YouTube](https://youtu.be/ZzwAxqFx6ew) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/support-plans-and-learning-profile/) · [MP4](videos/03-admin-training/A37-support-profile.mp4) |
+| A38 | **Teaching quality: observe & coach**<br>تدریسی معیار: مشاہدہ اور رہنمائی | 1:46 | [▶ YouTube](https://youtu.be/cq3GveJjAng) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/teaching-quality-observe-and-coach/) · [MP4](videos/03-admin-training/A38-teaching-quality.mp4) |
+| A39 | **Progress & trends: honest reports**<br>ترقی اور رجحانات: سچی رپورٹیں | 1:50 | [▶ YouTube](https://youtu.be/MFf_c1vwj6Y) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/progress-and-trends-honest-reports/) · [MP4](videos/03-admin-training/A39-progress-trends.mp4) |
+| A40 | **Timetable tools**<br>ٹائم ٹیبل کے اوزار | 1:34 | [▶ YouTube](https://youtu.be/RQTNICdU5QI) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/timetable-tools/) · [MP4](videos/03-admin-training/A40-timetable-tools.mp4) |
+| A41 | **Promotion & early warnings**<br>پروموشن اور ابتدائی انتباہات | 1:16 | [▶ YouTube](https://youtu.be/jug0XJ6-W_g) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/promotion-and-early-warnings/) · [MP4](videos/03-admin-training/A41-promotion-warnings.mp4) |
+| A42 | **The four-assessment workspace**<br>چار جانچ کا ورک اسپیس | 1:47 | [▶ YouTube](https://youtu.be/DcXadOwMW-Q) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/the-four-assessment-workspace/) · [MP4](videos/03-admin-training/A42-assessment-workspace.mp4) |
 
 ## Accountant training
 
@@ -131,6 +142,7 @@ For teachers: attendance, the daily diary, marks, syllabus, lesson plans, papers
 | T03 | **Marks & remarks**<br>نمبر اور ریمارکس | 2:19 | [▶ YouTube](https://youtu.be/jE1vg7bZf5s) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/marks-and-remarks/) · [MP4](videos/05-teacher-training/T03-teacher-marks.mp4) |
 | T04 | **Syllabus, lesson plans & papers**<br>نصاب، لیسن پلان اور پرچہ | 3:05 | [▶ YouTube](https://youtu.be/fE_SN_1Bi7E) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/syllabus-lesson-plans-and-papers/) · [MP4](videos/05-teacher-training/T04-teacher-syllabus-lessons-papers.mp4) |
 | T05 | **Timetable, leave & parents**<br>ٹائم ٹیبل، چھٹی اور والدین | 1:54 | [▶ YouTube](https://youtu.be/O6eLsahYCq8) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/timetable-leave-and-parents/) · [MP4](videos/05-teacher-training/T05-teacher-timetable-leave-parents.mp4) |
+| T06 | **Teacher: teaching log, checks & skills**<br>استاد: تدریسی ریکارڈ، جانچ اور مہارتیں | 2:33 | [▶ YouTube](https://youtu.be/_xPlwsYNDdE) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/teacher-teaching-log-checks-and-skills/) · [MP4](videos/05-teacher-training/T06-teacher-learning.mp4) |
 
 ## For parents
 
@@ -143,6 +155,7 @@ For parents: the dashboard, fees and online payment, attendance, diary, results,
 | P03 | **Attendance, diary & results**<br>حاضری، ڈائری اور نتیجہ | 1:35 | [▶ YouTube](https://youtu.be/-fZ4xf5u_Fg) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/attendance-diary-and-results/) · [MP4](videos/06-for-parents/P03-parent-attendance-diary-results.mp4) |
 | P04 | **Teacher, leave & meetings**<br>استاد سے بات، چھٹی اور ملاقات | 1:26 | [▶ YouTube](https://youtu.be/HpV7lQBQ5B0) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/teacher-leave-and-meetings/) · [MP4](videos/06-for-parents/P04-parent-teacher-leave-ptm.mp4) |
 | P05 | **Transport, library & health**<br>ٹرانسپورٹ، لائبریری اور صحت | 1:27 | [▶ YouTube](https://youtu.be/x2zyINq7MRQ) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/transport-library-and-health/) · [MP4](videos/06-for-parents/P05-parent-transport-more.mp4) |
+| P06 | **Parents: your child's learning progress**<br>والدین: بچے کی تعلیمی ترقی | 0:57 | [▶ YouTube](https://youtu.be/6qULeGiIUpQ) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/parents-your-childs-learning-progress/) · [MP4](videos/06-for-parents/P06-parent-learning-progress.mp4) |
 
 ## For students
 
@@ -153,6 +166,7 @@ For students: the dashboard, quizzes, online classes, notes, results and progres
 | S01 | **The student dashboard**<br>طالب علم کا ڈیش بورڈ | 1:14 | [▶ YouTube](https://youtu.be/NTfBNDqfYTM) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/the-student-dashboard/) · [MP4](videos/07-for-students/S01-student-dashboard.mp4) |
 | S02 | **Quizzes, online classes & notes**<br>کوئز، آن لائن کلاس اور نوٹس | 1:19 | [▶ YouTube](https://youtu.be/1Yzr6q25Tww) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/quizzes-online-classes-and-notes/) · [MP4](videos/07-for-students/S02-student-quiz-online-notes.mp4) |
 | S03 | **Results & my progress**<br>نتیجہ اور میری پیش رفت | 0:59 | [▶ YouTube](https://youtu.be/000p32UW8VY) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/results-and-my-progress/) · [MP4](videos/07-for-students/S03-student-results-progress.mp4) |
+| S04 | **Students: my learning progress**<br>طلبہ: میری تعلیمی ترقی | 0:31 | [▶ YouTube](https://youtu.be/j9V1aAugh3M) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/students-my-learning-progress/) · [MP4](videos/07-for-students/S04-student-learning-progress.mp4) |
 
 ## Other staff
 
