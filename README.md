@@ -1,9 +1,9 @@
 # School Management System — Video Tutorials (Urdu & English)
 
-**98 free step-by-step video tutorials** of a complete cloud school management system (school ERP): fees and
+**101 free step-by-step video tutorials** of a complete cloud school management system (school ERP): fees and
 vouchers, online fee payment, attendance (QR, biometric, face), exams and result cards, salaries and payroll, WhatsApp and
 SMS alerts, transport, library, hostel, the parent, teacher and student portals and the mobile app — about
-3 hours 38 minutes in all, recorded on the real screens with **Urdu and English captions**.
+3 hours 43 minutes in all, recorded on the real screens with **Urdu and English captions**.
 
 - 🌐 **Website:** [ourschoolsoftware.com](https://ourschoolsoftware.com) · [educationist.pk](https://educationist.pk) (Pakistan) · [easyschoolin.com](https://easyschoolin.com)
 - ▶️ **YouTube:** [School Management System channel](https://www.youtube.com/@schoolmanagementsystem)
@@ -16,12 +16,12 @@ SMS alerts, transport, library, hostel, the parent, teacher and student portals 
 
 - [Explainers](#explainers) — 15 videos
 - [Setup guides](#setup-guides) — 18 videos
-- [Admin training](#admin-training) — 44 videos
+- [Admin training](#admin-training) — 45 videos
 - [Accountant training](#accountant-training) — 3 videos
 - [Teacher training](#teacher-training) — 6 videos
 - [For parents](#for-parents) — 6 videos
 - [For students](#for-students) — 4 videos
-- [Other staff](#other-staff) — 2 videos
+- [Other staff](#other-staff) — 4 videos
 
 ## Explainers
 
@@ -120,6 +120,7 @@ The full training for principals and office staff, module by module, on the real
 | A40 | **Timetable tools**<br>ٹائم ٹیبل کے اوزار | 1:34 | [▶ YouTube](https://youtu.be/RQTNICdU5QI) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/timetable-tools/) · [MP4](videos/03-admin-training/A40-timetable-tools.mp4) |
 | A41 | **Promotion & early warnings**<br>پروموشن اور ابتدائی انتباہات | 1:16 | [▶ YouTube](https://youtu.be/jug0XJ6-W_g) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/promotion-and-early-warnings/) · [MP4](videos/03-admin-training/A41-promotion-warnings.mp4) |
 | A42 | **The four-assessment workspace**<br>چار جانچ کا ورک اسپیس | 1:47 | [▶ YouTube](https://youtu.be/DcXadOwMW-Q) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/the-four-assessment-workspace/) · [MP4](videos/03-admin-training/A42-assessment-workspace.mp4) |
+| A43 | **Coordinators (academic in-charge)**<br>کوآرڈینیٹر / تعلیمی انچارج | 1:56 | [▶ YouTube](https://youtu.be/EVzQbuTaucs) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/coordinators-academic-in-charge/) · [MP4](videos/03-admin-training/A43-coordinators.mp4) |
 
 ## Accountant training
 
@@ -176,6 +177,8 @@ For the librarian and the gatekeeper: their own accounts and daily work.
 |---|---|---|---|
 | O01 | **The librarian's account**<br>لائبریرین کا اکاؤنٹ | 1:08 | [▶ YouTube](https://youtu.be/H9MHoDmHHuU) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/the-librarians-account/) · [MP4](videos/08-other-staff/O01-librarian.mp4) |
 | O02 | **The gatekeeper's account**<br>گیٹ کیپر کا اکاؤنٹ | 1:21 | [▶ YouTube](https://youtu.be/w3Q1JeGGAuU) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/the-gatekeepers-account/) · [MP4](videos/08-other-staff/O02-gatekeeper.mp4) |
+| O03 | **Coordinator: dashboard & my wing**<br>کوآرڈینیٹر: ڈیش بورڈ اور ونگ | 1:49 | [▶ YouTube](https://youtu.be/-qiBN_R5W9k) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/coordinator-dashboard-and-my-wing/) · [MP4](videos/08-other-staff/O03-coordinator-wing.mp4) |
+| O04 | **Coordinator: approvals, marks lock & notices**<br>کوآرڈینیٹر: منظوریاں، نمبر لاک اور نوٹس | 1:43 | [▶ YouTube](https://youtu.be/hRIF8-Ot6BE) · [Step-by-step guide](https://ourschoolsoftware.com/video-tutorials/coordinator-approvals-marks-lock-and-notices/) · [MP4](videos/08-other-staff/O04-coordinator-approvals.mp4) |
 
 ## About the software
 
